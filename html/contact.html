@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Înscriere | Atherix-Z CEITI</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <div class="bg-animat"></div>
+  <div class="orb-mijloc"></div>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <img class="brand-logo" src="../images/logo.png" alt="Logo constelație Atherix">
+      <span class="brand-text">ATHERIX<span>-Z</span></span>
+    </a>
+
+    <input type="checkbox" id="meniu-mobil" class="meniu-check">
+    <label for="meniu-mobil" class="meniu-buton" aria-label="Deschide meniul">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="nav-links" aria-label="Meniu principal">
+      <a href="../index.html">Acasă</a>
+      <a href="atherix.html">Echipa</a>
+      <a href="robot.html">Roboți</a>
+      <a href="ftc.html">Experiența FTC</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a class="header-cta" href="https://forms.gle/uF3XRsnCwK9omBot5" target="_blank" rel="noopener noreferrer">Intră în echipă ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-header centrat">
+        <p class="eyebrow"><span></span> ALĂTURĂ-TE SAU SCRIE-NE</p>
+        <h1>Contact &amp; <em>Înscriere</em></h1>
+        <p>Ai întrebări despre echipa Atherix-Z, colaborări STEM sau vrei să vizitezi laboratorul nostru de robotică din cadrul CEITI? Trimite-ne un mesaj!</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="info-card">
+          <span class="badge">Formular de contact</span>
+          <h2>Trimite-ne un mesaj</h2>
+          <form class="form-contact" action="#" method="get">
+            <div class="camp-form">
+              <label for="nume">Nume și prenume:</label>
+              <input type="text" id="nume" name="nume" placeholder="Ex: Popescu Ion" required minlength="3" maxlength="60">
+            </div>
+
+            <div class="camp-form">
+              <label for="email">Adresă de e-mail:</label>
+              <input type="email" id="email" name="email" placeholder="exemplu@mail.md" required>
+            </div>
+
+            <div class="camp-form">
+              <label for="departament">Departamentul de interes:</label>
+              <select id="departament" name="departament" required>
+                <option value="">-- Alege o opțiune --</option>
+                <option value="mecanica">Mecanică &amp; Asamblare</option>
+                <option value="cad">Modelare &amp; Imprimare 3D (CAD)</option>
+                <option value="programare">Programare Java &amp; Autonomie</option>
+                <option value="pr">PR, Branding &amp; Media</option>
+                <option value="colaborare">Parteneriat / Întrebare generală</option>
+              </select>
+            </div>
+
+            <div class="camp-form">
+              <label for="mesaj">Mesajul tău:</label>
+              <textarea id="mesaj" name="mesaj" rows="4" maxlength="400" placeholder="Scrie mesajul tău aici..." required></textarea>
+            </div>
+
+            <div class="hero-actions">
+              <button type="submit" class="button button-primary">Trimite mesajul</button>
+              <button type="reset" class="button button-ghost">Resetează</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="info-card">
+          <span class="badge">Locația laboratorului</span>
+          <h2>Unde ne găsești (CEITI, Chișinău)</h2>
+          <p>Activăm în cadrul Centrului de Excelență în Informatică și Tehnologii Informaționale (CEITI), mun. Chișinău, bd. Cuza Vodă 3/2.</p>
+          <p>E-mail oficial: <a href="mailto:force.ceiti1@gmail.com">force.ceiti1@gmail.com</a></p>
+          <iframe
+            class="harta-embed"
+            title="Harta locației laboratorului Atherix-Z la CEITI Chișinău"
+            loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=28.8540%2C46.9790%2C28.8740%2C46.9910&amp;layer=mapnik">
+          </iframe>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-panel">
+      <div class="section-inner">
+        <div class="section-header centrat">
+          <p class="eyebrow"><span></span> VIDEO SEZONUL COMPETIȚIONAL</p>
+          <h2>Prezentarea provocării FTC DECODE</h2>
+          <p>Urmărește prezentarea oficială a temei de joc FIRST Tech Challenge pentru sezonul 2025–2026.</p>
+        </div>
+        <div class="video-wrap">
+          <iframe
+            class="video-embed"
+            src="https://www.youtube.com/embed/LCqWA6gSCXA"
+            title="Prezentare video oficială a sezonului FIRST Tech Challenge DECODE"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+
+        <div class="audio-box">
+          <h3>Audio: Introducere în tehnologie și robotică</h3>
+          <audio controls preload="metadata">
+            <source src="../media/podcast-robotica.mp3" type="audio/mpeg">
+            Browserul tău nu suportă redarea audio.
+          </audio>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="../images/logo.png" alt="Logo Atherix">
+          <img src="../images/mascota.png" alt="Mascota Atherix">
+        </div>
+        <p>Echipa de robotică FIRST Tech Challenge a Centrului de Excelență în Informatică și Tehnologii Informaționale.</p>
+        <p>Imagini: arhiva proprie Atherix-Z CEITI (utilizate cu acordul echipei).</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contactează-ne</h3>
+        <p>Hai să construim ceva memorabil împreună.</p>
+        <p>Email: <a href="mailto:force.ceiti1@gmail.com">force.ceiti1@gmail.com</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Comunitate &amp; Social</h3>
+        <div class="socials">
+          <a href="https://www.instagram.com/_atherix/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a href="https://www.facebook.com/people/Force-Ceiti/61559878701014/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+          <a href="https://forms.gle/uF3XRsnCwK9omBot5" target="_blank" rel="noopener noreferrer">Formular înscriere ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Atherix-Z · CEITI</span>
+      <span>Proiect realizat de Stanislav Perju</span>
+    </div>
+  </footer>
+
+</body>
+</html>
