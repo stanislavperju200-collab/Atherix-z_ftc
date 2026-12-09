@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roboții Noștri | Atherix-Z CEITI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-animat"></div>
+  <div class="orb-mijloc"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="img/logo.png" alt="Logo constelație Atherix">
+      <span class="brand-text">ATHERIX<span>-Z</span></span>
+    </a>
+
+    <input type="checkbox" id="meniu-mobil" class="meniu-check">
+    <label for="meniu-mobil" class="meniu-buton" aria-label="Deschide meniul">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="nav-links" aria-label="Meniu principal">
+      <a href="index.html">Acasă</a>
+      <a href="atherix.html">Echipa</a>
+      <a href="robot.html" class="active">Roboți</a>
+      <a href="FTC.html">Experiența FTC</a>
+      <a href="galerie.html">Galerie</a>
+      <a class="header-cta" href="https://forms.gle/uF3XRsnCwK9omBot5" target="_blank" rel="noopener noreferrer">Intră în echipă ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> SEZONUL 2025–2026 · DECODE</p>
+        <h1>Performanță și precizie <em>pe teren</em></h1>
+        <p class="hero-text">
+          Construit prin inovație și muncă în echipă în laboratorul CEITI: robotul nostru pentru
+          provocarea DECODE îmbină mobilitatea omnidirecțională X-Drive cu odometrie milimetrică
+          și control inteligent al lansării.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#sisteme-decode">Sistemele DECODE</a>
+          <a class="button button-ghost" href="#into-the-deep">Robotul 2024–2025</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="hero-image-wrap">
+          <img src="img/robot26.jpg" alt="Robotul Atherix-Z construit pentru sezonul DECODE 2025-2026">
+        </div>
+        <div class="mascota-plutitoare">
+          <img src="img/mascota.png" alt="Mascota dragon Atherix-Z">
+          <div>
+            <strong>X-Drive &amp; AprilTag</strong>
+            <span>Java Modular</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header centrat">
+        <p class="eyebrow"><span></span> PROIECȚII MECANICE</p>
+        <h2>Schema Tehnică a Robotului (2025–2026)</h2>
+        <p>Vederi detaliate asupra arhitecturii robotului din sezonul DECODE.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="image-card">
+          <div class="card-img">
+            <img src="img/fata.jpg" alt="Vedere frontală a robotului DECODE" loading="lazy">
+          </div>
+          <div class="card-content">
+            <h3>Vedere din Față</h3>
+            <p>Proiecția frontală evidențiază dimensiunile compacte ale șasiului și poziționarea sistemului rapid de colectare (Intake).</p>
+          </div>
+        </article>
+
+        <article class="image-card">
+          <div class="card-img">
+            <img src="img/lateral.jpg" alt="Vedere laterală a robotului DECODE" loading="lazy">
+          </div>
+          <div class="card-content">
+            <h3>Vedere Laterală</h3>
+            <p>Profilul lateral detaliază unghiurile de înclinare ale rampei, geometria brațului și centrul coborât de greutate.</p>
+          </div>
+        </article>
+
+        <article class="image-card">
+          <div class="card-img">
+            <img src="img/sus.jpg" alt="Vedere de sus asupra electronicii robotului" loading="lazy">
+          </div>
+          <div class="card-content">
+            <h3>Vedere Isometrică / De Sus</h3>
+            <p>Dispunerea curată a componentelor electronice (REV Control Hub &amp; Expansion Hub), a bateriei și a modulelor mecanice.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-panel" id="sisteme-decode">
+      <div class="section-inner">
+        <div class="section-header centrat">
+          <p class="eyebrow"><span></span> HARDWARE &amp; SOFTWARE</p>
+          <h2>Subsistemele Robotului DECODE</h2>
+          <p>Fiecare modul mecanic este sincronizat prin algoritmi Java pentru viteză și stabilitate.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="info-card">
+            <span class="badge">Tracțiune</span>
+            <h3>Șasiu &amp; Mecanică (X-Drive)</h3>
+            <p>Șasiu cu roți Mecanum montate în configurație X pentru deplasare omnidirecțională fluidă, rigiditate și schimbări instantanee de direcție.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="badge">Colectare</span>
+            <h3>Sistem de Colectare (Intake)</h3>
+            <p>Echipat cu motor dedicat de turație înaltă și rampă de ghidare pentru preluarea rapidă și fără blocaje a elementelor de joc.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="badge">Lansare</span>
+            <h3>Sistem de Lansare (Shooter)</h3>
+            <p>Carcasă rigidă cu roți volante echilibrate, braț de redirecționare și servomotor dedicat pentru unghiuri precise.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="badge">Localizare</span>
+            <h3>Arhitectură &amp; Odometrie</h3>
+            <p>Scris în Java pe clase modulare, folosind Control Hub, Expansion Hub și 2 pod-uri de odometrie (dead-wheels) pentru poziționare milimetrică.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="badge">Viziune AI</span>
+            <h3>Control Inteligent &amp; AprilTag</h3>
+            <p>Tabele de viteză bazate pe distanță, histerezis anti-oscilație (±5 cm), filtre low-pass și detecție vizuală cu markere AprilTag.</p>
+          </article>
+
+          <article class="info-card">
+            <span class="badge">Sezonul 2026–2027</span>
+            <h3>Următoarea Generație</h3>
+            <p>În laboratorul CEITI pregătim deja noi concepte CAD, piese printate 3D optimizate și rutine autonome și mai rapide.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="into-the-deep">
+      <div class="section-header centrat">
+        <p class="eyebrow"><span></span> SEZONUL 2024–2025 · INTO THE DEEP</p>
+        <h2>Generația precedentă de robot</h2>
+        <p>Robotul cu care am pus bazele ingineriei noastre în primul sezon complet FIRST Tech Challenge.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="image-card">
+          <div class="card-img">
+            <img src="img/sasiu.jpg" alt="Șasiul și sistemul de tracțiune din sezonul Into the Deep" loading="lazy">
+          </div>
+          <div class="card-content">
+            <h3>Șasiu &amp; Tracțiune</h3>
+            <p>Cadru structural robust și ușor, cu motoare dedicate pentru agilitate maximă pe terenul Into the Deep.</p>
+          </div>
+        </article>
+
+        <article class="image-card">
+          <div class="card-img">
+            <img src="img/glisiere.jpg" alt="Sistemul de ridicare pe glisiere liniare" loading="lazy">
+          </div>
+          <div class="card-content">
+            <h3>Sistemul de Ridicare (Lift)</h3>
+            <p>Glisiere telescopice rezistente și mecanisme de extindere controlate pentru plasarea elementelor la înălțime.</p>
+          </div>
+        </article>
+
+        <article class="image-card">
+          <div class="card-img">
+            <img src="img/clesti2.jpg" alt="Cleștii printați 3D și unitatea REV Control Hub" loading="lazy">
+          </div>
+          <div class="card-content">
+            <h3>Clești &amp; Control Hub</h3>
+            <p>Servomotoare și clești personalizați pentru prinderea sigură a specimenelor, coordonați prin Control Hub și sesiuni autonome Java.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="img/logo.png" alt="Logo Atherix">
+          <img src="img/mascota.png" alt="Mascota Atherix">
+        </div>
+        <p>Echipa de robotică FIRST Tech Challenge a Centrului de Excelență în Informatică și Tehnologii Informaționale.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contactează-ne</h3>
+        <p>Hai să construim ceva memorabil împreună.</p>
+        <p>Email: <a href="mailto:force.ceiti1@gmail.com">force.ceiti1@gmail.com</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Comunitate &amp; Social</h3>
+        <div class="socials">
+          <a href="https://www.instagram.com/_atherix/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a href="https://www.facebook.com/people/Force-Ceiti/61559878701014/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+          <a href="https://forms.gle/uF3XRsnCwK9omBot5" target="_blank" rel="noopener noreferrer">Formular înscriere ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Atherix-Z · CEITI</span>
+      <span>Proiect realizat de Stanislav Perju</span>
+    </div>
+  </footer>
+
+</body>
+</html>
